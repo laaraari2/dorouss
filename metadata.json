@@ -1,0 +1,11 @@
+{
+  "name": "Prof Maroc AI - أستاذ المغرب",
+  "description": "المنصة الذكية الأولى للأساتذة في المغرب: توليد فروض، ملخصات، دروس تفاعلية كالفيديو، وجذاذات بيداغوجية بدقة المناهج الوطنية 2026-2027.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
